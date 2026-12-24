@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">行迹</string>
+    <string name="app_subtitle">全国地点标记与行程规划</string>
+    <string name="tab_explore">发现</string>
+    <string name="tab_notes">攻略</string>
+    <string name="tab_map">地图</string>
+    <string name="tab_profile">我的</string>
+</resources>
